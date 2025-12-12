@@ -1,0 +1,28 @@
+{
+    "name": "topmost/backend",
+    "description": "TopMost SuperApp Backend",
+    "type": "project",
+    "require": {
+        "firebase/php-jwt": "^6.10",
+        "vlucas/phpdotenv": "^5.5",
+        "symfony/polyfill-mbstring": "^1.28"
+    },
+    "autoload": {
+        "psr-4": {
+            "Core\\": "core/",
+            "Models\\": "models/",
+            "Modules\\": "modules/",
+            "Auth\\": "modules/auth/",
+            "User\\": "modules/user/",
+            "Vendor\\": "modules/vendor/",
+            "Driver\\": "modules/driver/",
+            "Admin\\": "modules/admin/",
+            "Listings\\": "modules/listings/",
+            "Categories\\": "modules/categories/",
+            "Orders\\": "modules/orders/",
+            "Chat\\": "modules/chat/",
+            "Notifications\\": "modules/notifications/",
+            "Utils\\": "utils/"
+        }
+    }
+}
